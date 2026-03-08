@@ -24,8 +24,8 @@ def predict():
                             "time": data["time"],
                             "size": data["size"]}])  # Convert data to DataFrame
      # Convert data to DataFrame
-    prediction = model.predict(input_df)  # Make prediction # array[tip_value]
-    return jsonify({"prediction": prediction[0]})  # Return prediction as JSON
+    prediction = model.predict(input_df) 
+    return jsonify({"prediction": prediction[0]}) 
 
 
 if __name__ == "__main__":
